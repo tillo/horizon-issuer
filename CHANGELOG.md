@@ -1,5 +1,43 @@
 # Changelog
 
+## [1.1.0](https://github.com/tillo/horizon-issuer/compare/2.0.2...1.1.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* allow using existing cert-manager approvers ([#68](https://github.com/tillo/horizon-issuer/issues/68))
+
+### Features
+
+* allow using existing cert-manager approvers ([#68](https://github.com/tillo/horizon-issuer/issues/68)) ([1911c81](https://github.com/tillo/horizon-issuer/commit/1911c813bdb70ef3f84b2a75edaa60aef5a0d5e7))
+* **challenge:** add challenge support for Horizon issuer ([#73](https://github.com/tillo/horizon-issuer/issues/73)) ([27679ec](https://github.com/tillo/horizon-issuer/commit/27679ecf75509a64196aab268eda98fa04470b0e))
+* generate chart using helm/v2-alpha ([5b1d400](https://github.com/tillo/horizon-issuer/commit/5b1d400f3847a23f0e480f6dbcf988be520b0234))
+* migrate to kubebuilder v4 ([5b1d400](https://github.com/tillo/horizon-issuer/commit/5b1d400f3847a23f0e480f6dbcf988be520b0234))
+* use the horizon go sdk ([5b1d400](https://github.com/tillo/horizon-issuer/commit/5b1d400f3847a23f0e480f6dbcf988be520b0234))
+* v1 graduation ([#22](https://github.com/tillo/horizon-issuer/issues/22)) ([5b1d400](https://github.com/tillo/horizon-issuer/commit/5b1d400f3847a23f0e480f6dbcf988be520b0234))
+
+
+### Bug Fixes
+
+* allow templating replicas ([#51](https://github.com/tillo/horizon-issuer/issues/51)) ([6313a30](https://github.com/tillo/horizon-issuer/commit/6313a30f545b0edd033acfea929c737e91fa92a4))
+* **certificaterequest:** bug horizon issuer blocks certificaterequest ([#82](https://github.com/tillo/horizon-issuer/issues/82)) ([570e1d8](https://github.com/tillo/horizon-issuer/commit/570e1d8e409193296bc5538f0a2c476763ba426d))
+* **certificates:** implement syncLastCertificateId to manage parent Certificate ID updates ([#81](https://github.com/tillo/horizon-issuer/issues/81)) ([37e04e9](https://github.com/tillo/horizon-issuer/commit/37e04e977a9c903ded0e102f288c5252a3a573ab))
+* **deps:** bump golang.org/x/net to v0.62.0 and Go to 1.27.4 (INT-1034) ([ebf2264](https://github.com/tillo/horizon-issuer/commit/ebf2264aee958520cd6cc1320765bd1d0f0200b8))
+* **error:** un usable error log in horizon issuer ([#56](https://github.com/tillo/horizon-issuer/issues/56)) ([ddb0e64](https://github.com/tillo/horizon-issuer/commit/ddb0e64f21004f93b4ed48b54823ae51aa531e15))
+* **helm:** add imagePullSecrets to templatable values ([#42](https://github.com/tillo/horizon-issuer/issues/42)) ([1bdcff0](https://github.com/tillo/horizon-issuer/commit/1bdcff0f1974d913c521f8dc8d145b428900909e))
+* **issuer:** fix annotations on ingress and certificates ([#17](https://github.com/tillo/horizon-issuer/issues/17)) ([f14cbc3](https://github.com/tillo/horizon-issuer/commit/f14cbc3a06932eab5fa0935c53f640f9767b230a))
+* **rbac:** give get,list and watch verbs on ingresses ([47aa1c5](https://github.com/tillo/horizon-issuer/commit/47aa1c51ce1cef3436aa266897e429b176ac158d))
+* **rbac:** give get,list and watch verbs on ingresses ([1c6c1a7](https://github.com/tillo/horizon-issuer/commit/1c6c1a7658948e7037c402a118b238174a9320f9))
+* set failure time upon failure ([#16](https://github.com/tillo/horizon-issuer/issues/16)) ([303d245](https://github.com/tillo/horizon-issuer/commit/303d245624ed6e9424020a969a61c889ae1a5b4e))
+* trim trailing slashes in horizon instances URLs ([#45](https://github.com/tillo/horizon-issuer/issues/45)) ([c3fe83e](https://github.com/tillo/horizon-issuer/commit/c3fe83eb2d737258085f8b3244cb9b87a67c53a4))
+* trivy-to-linear action checkout ([#71](https://github.com/tillo/horizon-issuer/issues/71)) ([c8dc6b4](https://github.com/tillo/horizon-issuer/commit/c8dc6b49e171a68ec9a8814cb238213fffe7f024))
+
+
+### Miscellaneous Chores
+
+* release 1.0.2 ([e99cf19](https://github.com/tillo/horizon-issuer/commit/e99cf1980d34db2719852b35c3d410d1798fae0a))
+* request release 1.1.0 ([#58](https://github.com/tillo/horizon-issuer/issues/58)) ([f394d29](https://github.com/tillo/horizon-issuer/commit/f394d29bad2206e069ef07dc3427a74d36172af3))
+
 ## [2.0.2](https://github.com/evertrust/horizon-issuer/compare/2.0.1...2.0.2) (2026-11-26)
 
 
